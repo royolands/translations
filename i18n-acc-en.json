@@ -54,6 +54,7 @@
   },
   "common": {
     "back": "Back",
+    "inactive": "Inactive",
     "logout": "Logout",
     "loading": "Loading...",
     "reset": "Reset",
@@ -127,7 +128,9 @@
       "pwd_current": "Current Password",
       "pwd_new": "New Password",
       "pwd_confirm": "Confirm Password",
-      "btn_update_pwd": "Update Password"
+      "btn_update_pwd": "Update Password",
+      "devices_title": "Devices",
+      "devices_desc": "All authorized devices"
     },
     "notifications": {
       "via_email": "Receive notifications via Email",
@@ -181,7 +184,10 @@
       "next_step_btn": "Next Step",
       "email_step2_desc": "Almost done! We sent a code to your NEW email address.",
       "code_new_label": "Verification Code (New Email)",
-      "confirm_change_btn": "Confirm Change"
+      "confirm_change_btn": "Confirm Change",
+      "send_code_title": "Verification code",
+      "send_code_desc": "Click the Send button",
+      "send_btn": "Send"
     }
   },
   "consent": {
