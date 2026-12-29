@@ -19,7 +19,7 @@
   { "code": "no", "label": "Norsk" },
   { "code": "ro", "label": "Română" },
   { "code": "ka", "label": "ქართული" },
-  { "code": "hy", "label": "Հայերեն" },
+  { "code": "hy2", "label": "Հայերեն" },
   { "code": "ja", "label": "日本語" },
   { "code": "ko", "label": "한국어" },
   { "code": "zh", "label": "简体中文" },
