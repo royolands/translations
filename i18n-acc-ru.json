@@ -107,7 +107,17 @@
     "err_code_expired": "Код истёк. Запросите новый.",
     "err_too_many_requests": "Слишком много запросов. Подождите минуту.",
     "err_password_leaked": "Этот пароль найден в базах утечек. Выберите другой.",
-    "err_server": "Ошибка сервера. Попробуйте позже."
+    "err_server": "Ошибка сервера. Попробуйте позже.",
+    "or_continue_with": "Или войти через",
+    "continue_with": "Войти через",
+    "continue_with_microsoft": "Войти через Microsoft",
+    "social_login_failed": "Ошибка входа",
+    "allow_popups": "Разрешите всплывающие окна в браузере",
+    "allow_popups_vk": "Разрешите всплывающие окна для VK",
+    "auth_init_failed": "Не удалось инициализировать авторизацию",
+    "reset_password_desc": "Сбросить ваш пароль",
+    "faq_title": "FAQ",
+    "faq_desc": "Частые вопросы"
   },
   "common": {
     "back": "Назад",
